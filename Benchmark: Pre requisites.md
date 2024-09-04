@@ -5,8 +5,7 @@ Some pre-requisites that will be follow on all benchmarks
 ## Having a linear speed download
 
 Limit download speed limit to 30mbps
-
-![../assets/internet-speed.png](../assets/internet-speed.png)
+[[../assets/internet-speed.png|Limit Speed Proof]]
 
 Since my internet speed is 300mbps, I limited it to a lower speed to ensure all tests are performed with the same speed (30mbps) and make the benchmark fair.
 
