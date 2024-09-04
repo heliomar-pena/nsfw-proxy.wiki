@@ -14,7 +14,7 @@ This benchmark has been performed before the version 0.0.1 was released. Only wi
 
 ### Docker Proxy
 
-![With docker proxy](/assets/0.0.0/instagram/docker.png)
+[[/assets/0.0.0/instagram/docker.png|Docker Proxy]]
 
 ### Only Proxy
 
