@@ -14,40 +14,40 @@ This benchmark has been performed before the version 0.0.1 was released. Only wi
 
 ### Docker Proxy
 
-![With docker proxy](../assets/0.0.0/instagram/docker.png)
+![With docker proxy](/assets/0.0.0/instagram/docker.png)
 
 ### Only Proxy
 
-![Only proxy](../assets/0.0.0/instagram/proxy.png)
+![Only proxy](/assets/0.0.0/instagram/proxy.png)
 
 ### No Proxy
 
-![No proxy](../assets/0.0.0/instagram/no-proxy.png)
+![No proxy](/assets/0.0.0/instagram/no-proxy.png)
 
 ## Pinterest
 
 ### Docker Proxy
 
-![With docker proxy](../assets/0.0.0/pinterest/docker.png)
+![With docker proxy](/assets/0.0.0/pinterest/docker.png)
 
 ### Only Proxy
 
-![Only proxy](../assets/0.0.0/pinterest/proxy.png)
+![Only proxy](/assets/0.0.0/pinterest/proxy.png)
 
 ### No Proxy
 
-![No proxy](../assets/0.0.0/pinterest/no-proxy.png)
+![No proxy](/assets/0.0.0/pinterest/no-proxy.png)
 
 ## Reddit
 
 ### Docker Proxy
 
-![With docker proxy](../assets/0.0.0/reddit/docker.png)
+![With docker proxy](/assets/0.0.0/reddit/docker.png)
 
 ### Only Proxy
 
-![Only proxy](../assets/0.0.0/reddit/proxy.png)
+![Only proxy](/assets/0.0.0/reddit/proxy.png)
 
 ### No Proxy
 
-![No proxy](../assets/0.0.0/reddit/no-proxy.png)
+![No proxy](/assets/0.0.0/reddit/no-proxy.png)
